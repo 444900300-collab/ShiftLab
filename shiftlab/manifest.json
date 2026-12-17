@@ -1,0 +1,97 @@
+{
+  "repository": "jiashengsally/llm-regression-signals",
+  "commit": "ce974d7bedebe3b12af6ba354b0eebabc9d3dd28",
+  "expected_sha256": "460f5cc91b052751d54c03f5225561098dd51275b82b4db57d89ddc9cb4019b7",
+  "files": {
+    "results_gemma12_gpqa.csv": {
+      "size": 72221,
+      "sha256": "5736a211842e482dd03abb6dbbcc8ab14231c9eda0b1cb60a3c5b2b7ed984c90",
+      "git_blob": "574a1ee27b8e80f7b44496a7b115f66217aeade5"
+    },
+    "results_gemma12_gsm8k.csv": {
+      "size": 203801,
+      "sha256": "386319ae194cc5737077fdb20f5a9bf8a99a371bcb49f5b79c6e8943154a488b",
+      "git_blob": "ff97c3884547ba6c31e75973365b545c5779b7b1"
+    },
+    "results_gemma12_mcq_n3000.csv": {
+      "size": 483858,
+      "sha256": "b262c2b8b8200ef4a7de7c7e77bdd56c3051d3042a29bd64d0453b66abfa438a",
+      "git_blob": "4f18b7e3130091907a13787379823b589bffae45"
+    },
+    "results_llama23_gpqa.csv": {
+      "size": 82467,
+      "sha256": "b9a199ce6a2c9815a6c6a1cb52525133ed95cd4840e6901d603933d803e11914",
+      "git_blob": "02fde996ed81d44e847b68693618e8f6b74eee8e"
+    },
+    "results_llama23_gsm8k.csv": {
+      "size": 363357,
+      "sha256": "c573a99e4de88f10ee7c8700403462a1644f54c251c21d064fb6f7996ec9f6b3",
+      "git_blob": "7436f7f3185a0a0fe5be4505d4987d2a04dceab7"
+    },
+    "results_llama23_mcq_n3000.csv": {
+      "size": 549525,
+      "sha256": "fb222b7272031b7736cc7d701a96f562db76faf524aa902a892507d43035c229",
+      "git_blob": "f5deb9efbee3f25fd482b0625b172b6dadd028dd"
+    },
+    "results_llama_gpqa.csv": {
+      "size": 84104,
+      "sha256": "5f6f6ac83b55c83230eb003a43d70098f5173eb2db3bfa92c796624629f82883",
+      "git_blob": "8930831b1aef1d454fc7486db2c026e9dd6f937b"
+    },
+    "results_llama_gsm8k.csv": {
+      "size": 379929,
+      "sha256": "af7a4b3763a35c4709e14f608aec7ff0fff888e00f3207c964dcdb9b59817ffe",
+      "git_blob": "f5da23fbca2c3e4e3315472569a8c7559ee48dd8"
+    },
+    "results_llama_mcq_n3000.csv": {
+      "size": 559623,
+      "sha256": "2a26e95dd3a5da9ccf58134e7169d273ed62359ab4eb9bb4a29148e2a6f86f0e",
+      "git_blob": "afbbfbf3257bc4ec8a2c589deeed7bff8d89b386"
+    },
+    "results_mistral_gpqa.csv": {
+      "size": 80004,
+      "sha256": "08d4bb8d2282cbe8b3d66e19db8120fba38cc56ca757975b78e0aa4e1f01bb14",
+      "git_blob": "a54655e1108b2c53eddd192bd891f2a806ef2c28"
+    },
+    "results_mistral_gsm8k.csv": {
+      "size": 364004,
+      "sha256": "ceb6e25309e46e21e9a4f524fb99a7c77716dd34b1bbec8eb8f11a5af0bcf579",
+      "git_blob": "aaca8d9bad637833889d6a4502dd7023ccce5a65"
+    },
+    "results_mistral_mcq_n3000.csv": {
+      "size": 536485,
+      "sha256": "f4c22c179d21d608ad5b6a1afa36421c3a5302b471c2cd5df48bfd298c93b248",
+      "git_blob": "1317d5d2effdadc04bea1af6ef63827e00801d9c"
+    },
+    "results_qwen2_gpqa.csv": {
+      "size": 81389,
+      "sha256": "21cc489164c8d5e078cc11f9b5c82c129ad192de8727691c8f7b5f38b75ac844",
+      "git_blob": "4f20eccfbb2654d4f52422fa9808938dfb14fdb8"
+    },
+    "results_qwen2_gsm8k.csv": {
+      "size": 372428,
+      "sha256": "f22e3a387bbb3e3e437ff9f323134a802fe276fd08e033f9b107cadf956694b4",
+      "git_blob": "253a9dbc0511e8c76f1d7dd3def93052b8fe7f45"
+    },
+    "results_qwen2_mcq_n3000.csv": {
+      "size": 544450,
+      "sha256": "bcaf748d32db796e7b58c2bf9a714e9817a8d75b75067b3d26e4aac955f5d34b",
+      "git_blob": "a34bdfcbb873e83a50a9eaf8893bfa3d7e08c51d"
+    },
+    "results_qwen_gpqa.csv": {
+      "size": 72634,
+      "sha256": "37de968aa8d2532ef3e08fe1aa44468e4ca86eb4cf20ee2348583183530f2611",
+      "git_blob": "53f51490afe396630aefbe45941edec0f567e544"
+    },
+    "results_qwen_gsm8k.csv": {
+      "size": 205757,
+      "sha256": "0adb1cdde37b0aae29e69ea3ed3b13171b89884a256c283a43c8a413c92a333f",
+      "git_blob": "6c438f0f36fc73985dbbd36d1b341088a897ce01"
+    },
+    "results_qwen_mcq_n3000.csv": {
+      "size": 482457,
+      "sha256": "fe54218d6bd4cc7e3557731da51923ba06169498cd6f6307ac9d4c2ac2274633",
+      "git_blob": "3a16b1cf4d290d0061615772d170fc36089d83e5"
+    }
+  }
+}
