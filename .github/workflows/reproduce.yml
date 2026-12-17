@@ -1,0 +1,43 @@
+name: ShiftLab checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    strategy:
+      matrix:
+        python: ["3.10", "3.14"]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -v
+
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m shiftlab fetch
+      - run: python -m unittest discover -v
+        env:
+          SHIFTLAB_DATA_DIR: .cache/shiftlab
+      - run: python -m shiftlab reproduce --offline --bootstrap
+      - run: python -m shiftlab verify
+      - run: python -m shiftlab shortlist --offline --target qwen --task MMLU-Pro --mask 63
