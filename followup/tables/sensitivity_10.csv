@@ -1,0 +1,7 @@
+contrast,estimate,p025_rank50,p975_rank1950
+macro_six_low_minus_selected_single_low_pp,0.881594863,-1.221761754,4.010392905
+macro_six_low_minus_conf_excluding_GSM8K_pp,-0.260383674,-3.034400848,2.302159082
+pooled_six_low_minus_conf_pp,2.601522843,0.504413619,4.316546763
+pooled_six_low_minus_selected_single_low_pp,0.000000000,-1.341540404,1.924310455
+total_extra_hits_six_low_minus_conf,41.000000000,8.000000000,68.000000000
+total_extra_hits_six_low_minus_selected_single_low,0.000000000,-21.000000000,30.000000000

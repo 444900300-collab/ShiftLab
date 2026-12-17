@@ -1,0 +1,13 @@
+task,target,source_selected_single,budget,conf_hits,single_low_hits,six_low_hits,shared_shortlist,shared_hits,only_single_hits,only_six_hits
+MMLU-Pro,qwen,gemma12_new,124,85,89,80,55,40,49,40
+MMLU-Pro,llama,qwen2_new,95,71,72,63,48,40,32,23
+MMLU-Pro,mistral,qwen2_new,82,48,53,51,51,36,17,15
+MMLU-Pro,gemma12,qwen2_new,88,51,55,67,51,37,18,30
+GPQA,qwen,gemma12_new,14,12,13,10,3,3,10,7
+GPQA,llama,qwen2_new,13,8,7,5,3,1,6,4
+GPQA,mistral,qwen2_new,12,4,5,5,4,1,4,4
+GPQA,gemma12,qwen2_new,12,8,8,9,3,3,5,6
+GSM8K,qwen,gemma12_new,119,10,12,14,57,10,2,4
+GSM8K,llama,gemma12_new,105,17,30,33,56,21,9,12
+GSM8K,mistral,gemma12_new,56,22,28,33,32,19,9,14
+GSM8K,gemma12,qwen2_new,65,4,9,11,22,7,2,4
